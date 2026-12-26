@@ -1,5 +1,8 @@
 {
   "name": "hello-world",
+  "description": "The reference bot of OpenTgBots, and the template for new ones",
+  "homepage": "https://github.com/opentgbots/hello-world",
+  "repository": { "type": "git", "url": "git+https://github.com/opentgbots/hello-world.git" },
   "private": true,
   "license": "MIT",
   "type": "module",

@@ -1,5 +1,7 @@
 # Hello World
 
+[![Tests](https://github.com/opentgbots/hello-world/actions/workflows/tests.yml/badge.svg)](https://github.com/opentgbots/hello-world/actions/workflows/tests.yml)
+
 The smallest useful [OpenTgBots](https://github.com/opentgbots) bot. It greets its owner by name, counts their
 messages, and refuses everyone else. Use it as the template for your own bot.
 
@@ -21,13 +23,14 @@ The bot never checks who is writing. OpenTgBots does that for every bot, before 
 
 1. Copy this repo and change `id`, `name` and `description` in `bot.json`.
 2. Change the code. The functions in `sdk` are described in
-   [Telegram's documentation](https://core.telegram.org/bots/serverless); the bot contract in the `app` repo says which
-   of them work so far.
+   [Telegram's documentation](https://core.telegram.org/bots/serverless); [the bot
+   contract](https://github.com/opentgbots/app/blob/main/shared/contract/CONTRACT.md) says which of them work so far.
 3. Run the tests. You need [Node.js](https://nodejs.org) 22.15 or newer, and nothing else:
 
        npm test
 
-4. Check that the bot follows the contract. With the `app` repo next to this one:
+4. Check that the bot follows the contract. With the
+   [`app`](https://github.com/opentgbots/app) repo next to this one:
 
        node ../app/shared/contract/check.mjs .
 
