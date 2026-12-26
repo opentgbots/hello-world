@@ -1,0 +1,37 @@
+# Hello World
+
+The smallest useful [OpenTgBots](https://github.com/opentgbots) bot. It greets its owner by name, counts their
+messages, and refuses everyone else. Use it as the template for your own bot.
+
+OpenTgBots is in development: the app that installs this bot doesn't exist yet.
+
+## What is in here
+
+| File | What it does |
+| --- | --- |
+| `bot.json` | Describes the bot: what it stores, which websites it contacts, who can use it |
+| `tgcloud/handlers/message.js` | Runs for every message |
+| `tgcloud/lib/texts.js` | Everything the bot says |
+| `tests/` | Tests that run without Telegram |
+
+The bot never checks who is writing. OpenTgBots does that for every bot, before the bot's own code runs.
+
+## Make your own bot
+
+1. Copy this repo and change `id`, `name` and `description` in `bot.json`.
+2. Change the code. The functions in `sdk` are described in
+   [Telegram's documentation](https://core.telegram.org/bots/serverless); the bot contract in the `app` repo says which
+   of them work so far.
+3. Run the tests. You need [Node.js](https://nodejs.org) 22.15 or newer, and nothing else:
+
+       npm test
+
+4. Check that the bot follows the contract. With the `app` repo next to this one:
+
+       node ../app/shared/contract/check.mjs .
+
+5. Increase `version` in `bot.json` with every release.
+
+## Licence
+
+MIT. You can do what you like with it, including starting your own bot under another licence.
