@@ -3,7 +3,8 @@
 The smallest useful [OpenTgBots](https://github.com/opentgbots) bot. It greets its owner by name, counts their
 messages, and refuses everyone else. Use it as the template for your own bot.
 
-OpenTgBots is in development: the app that installs this bot doesn't exist yet.
+OpenTgBots is in development, and its phone app doesn't exist yet. Until then, a command installs this bot from a
+computer: see [the steps](https://github.com/opentgbots/app/blob/main/docs/INSTALL.md).
 
 ## What is in here
 
