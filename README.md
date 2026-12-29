@@ -15,7 +15,11 @@ computer: see [the steps](https://github.com/opentgbots/app/blob/main/docs/INSTA
 | `bot.json` | Describes the bot: what it stores, which websites it contacts, who can use it |
 | `tgcloud/handlers/message.js` | Runs for every message |
 | `tgcloud/lib/texts.js` | Everything the bot says |
+| `tgcloud/lib/texts-it.js` | The same in Italian |
+| `tgcloud/lib/language.js` | Picks the language of the person's Telegram app. Here you add another one |
 | `tests/` | Tests that run without Telegram |
+
+It answers in Italian if your Telegram app is set to Italian, and otherwise in English.
 
 The bot never checks who is writing. OpenTgBots does that for every bot, before the bot's own code runs.
 
